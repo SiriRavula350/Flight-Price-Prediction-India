@@ -70,9 +70,6 @@ In the next phase of the project, I plan to explore additional regression models
 
 [View the Capstone Project Notebook](CapstoneProject.ipynb)
 
-## Instructions to Run the Notebook
-
-Download Clean_Dataset.csv from the Kaggle dataset link provided above and place it in the data folder before running the notebook.
 
 ## Tools and Libraries
 
