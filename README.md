@@ -15,6 +15,15 @@ The dataset was obtained from Kaggle and contains 300,153 flight pricing records
 
 [Flight Price Prediction Dataset](https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction)
 
+The downloaded ZIP file contains three CSV files: business.csv, Clean_Dataset.csv, and economy.csv. Only Clean_Dataset.csv was used for this project.
+
+### Instructions to Run the Notebook
+
+1. Download and extract the ZIP file from the Kaggle link above.
+2. Create a folder named `data` in the working directory.
+3. Place `Clean_Dataset.csv` inside the data folder.
+4. Open the notebook in Google Colab or Jupyter Notebook and run all cells.
+
 ## Methodology
 
 - Data cleaning and preparation
